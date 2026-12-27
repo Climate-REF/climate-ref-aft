@@ -93,7 +93,7 @@ jobs:
 
   integration:
     if: github.repository == 'Climate-REF/climate-ref-aft'
-    runs-on: arc-climate-ref
+    runs-on: arc-climate-ref-large
     needs: [install-pinned]
     steps:
       - uses: actions/checkout@v7
